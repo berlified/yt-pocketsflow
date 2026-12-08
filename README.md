@@ -1,4 +1,4 @@
-# Digital Product Studio Skills
+# Research Youtube for the best digital products you can sell and also create them
 
 **5 agent skills for researching YouTube/Instagram channels → creating digital products via Pocketsflow MCP.**
 
