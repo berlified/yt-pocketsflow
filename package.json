@@ -1,0 +1,40 @@
+{
+  "name": "yt-pocketsflow-skills",
+  "version": "1.0.0",
+  "description": "4 skills + dashboard for researching YouTube/IG channels → creating digital products via Pocketsflow MCP",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/berlified/yt-pocketsflow.git"
+  },
+  "workspaces": [
+    "skills/*",
+    "apps/dashboard"
+  ],
+  "scripts": {
+    "dashboard:dev": "cd apps/dashboard && npm run dev",
+    "dashboard:build": "cd apps/dashboard && npm run build",
+    "dashboard:start": "cd apps/dashboard && npm run start",
+    "skills:install": "node scripts/install-skills.js"
+  },
+  "skills": [
+    "skills/research",
+    "skills/inspiration",
+    "skills/create",
+    "skills/pocketsflow-create"
+  ],
+  "keywords": [
+    "skills",
+    "ai-agents",
+    "pocketsflow",
+    "digital-products",
+    "youtube-research",
+    "instagram-research"
+  ],
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
